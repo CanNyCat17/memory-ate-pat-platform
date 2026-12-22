@@ -24,24 +24,6 @@
 
 项目获得全国大学生集成电路创新创业大赛「胜达克」企业命题**西南赛区一等奖**和**全国总决赛一等奖**。奖项属于参赛团队；仓库维护者主要负责代码与算法、初赛平台搭建，以及复赛和决赛阶段面向竞赛约束的 PAT 软件开发。
 
-两阶段奖项证书均已获授权公开；展示版本遮蔽了二维码与证书编号，保留参赛单位、指导教师、参赛队员、赛题和奖项信息。
-
-| 西南赛区一等奖 | 全国总决赛一等奖 |
-|---|---|
-| ![全国大学生集成电路创新创业大赛西南赛区一等奖证书（二维码与证书编号已遮蔽）](docs/assets/awards/southwest-first-prize-redacted.png) | ![全国大学生集成电路创新创业大赛全国总决赛一等奖证书（二维码与证书编号已遮蔽）](docs/assets/awards/national-finals-first-prize-redacted.png) |
-
-> 证书用于记录参赛团队获得西南赛区一等奖和全国总决赛一等奖；[大赛官网获奖名单](https://univ.ciciec.com/nd.jsp?fromMid=3&groupId=2&id=1083)提供了公开赛事记录。赛事名称、印章和相关标识归各自权利人所有，展示不表示主办方或命题企业为本开源仓库背书。
-
-### 全国总决赛一等奖与参赛纪念
-
-以下为团队在上海参加全国总决赛、项目海报展示和一等奖颁奖现场的纪实照片。团队成员已同意公开本人真实人物形象；照片已移除 EXIF/GPS 等隐藏元数据。现场其他参赛者不作身份标注。
-
-| 上海参赛纪念 | 总决赛项目海报墙 | 全国一等奖颁奖现场 |
-|---|---|---|
-| ![团队在上海外滩参加全国总决赛期间合影](docs/assets/competition/national-finals-team-in-shanghai.jpg) | ![团队在第十届集创赛芯片设计与产业链赛项总决赛海报墙前合影](docs/assets/competition/national-finals-poster-session.jpg) | ![团队成员在第十届集创赛全国总决赛一等奖颁奖现场](docs/assets/competition/national-first-prize-ceremony.jpg) |
-
-> 照片仅用于记录团队参赛与获奖经历。人物肖像已获团队成员同意公开；赛事背景、海报、标识及现场布置归相应权利人所有，展示不表示赛事主办方为本仓库背书。
-
 > **English summary:** An open-source memory-device ATE/PAT generation project developed for the “ShengDaKe” enterprise challenge of the National College Student Integrated Circuit Innovation and Entrepreneurship Competition. It contains the AT24C02 preliminary platform, the competition-tuned BY25Q40AL regional generator, and the open-source national-finals PAT platform v1.0.9. The team received First Prize in the Southwest regional stage and First Prize in the National Finals. Documentation is Chinese-first; commands, file formats, architecture diagrams, and code identifiers are English-friendly.
 
 ## 目录

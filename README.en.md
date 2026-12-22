@@ -21,24 +21,7 @@ Memory ATE PAT Platform is an engineering project for generating, inspecting, an
 
 The national finals have concluded, and the team received **First Prize in the National Finals**. “First Prize” is an award tier, not an overall ranking.
 
-The team received **First Prize in the Southwest regional stage** and **First Prize in the National Finals**. These are team awards. The repository maintainer’s primary responsibilities are code and algorithms, construction of the preliminary-round platform, and PAT software development for the regional and national-final stages. Both certificates are published with permission; their QR codes and certificate numbers are redacted while the award information and credited participants remain visible.
-
-| Southwest regional First Prize | National Finals First Prize |
-|---|---|
-| ![Certificate for First Prize in the Southwest regional stage, with its QR code and certificate number redacted](docs/assets/awards/southwest-first-prize-redacted.png) | ![Certificate for First Prize in the National Finals, with its QR code and certificate number redacted](docs/assets/awards/national-finals-first-prize-redacted.png) |
-
-> Published to document the team awards. The [official award listing](https://univ.ciciec.com/nd.jsp?fromMid=3&groupId=2&id=1083) provides an additional public competition record. Names, seals, and competition marks remain with their respective rights holders; displaying the certificates does not imply endorsement of this repository.
-
-### National Finals First Prize and team memories
-
-The following documentary photographs record the team’s national-finals trip to Shanghai, the project poster session, and the First Prize ceremony. Team members have consented to publication of their real likenesses. Hidden EXIF/GPS metadata has been removed, and unrelated attendees are not identified.
-
-| Shanghai team memory | National-finals poster session | First Prize ceremony |
-|---|---|---|
-| ![Team photograph in Shanghai during the National Finals](docs/assets/competition/national-finals-team-in-shanghai.jpg) | ![Team photograph in front of the 10th competition's national-finals poster wall](docs/assets/competition/national-finals-poster-session.jpg) | ![Team member at the National Finals First Prize ceremony](docs/assets/competition/national-first-prize-ceremony.jpg) |
-
-> These photographs document the team’s participation and award. Team likenesses are published with consent. Event graphics, posters, marks, and venue materials remain with their respective rights holders; display does not imply endorsement of this repository.
-
+The team received **First Prize in the Southwest regional stage** and **First Prize in the National Finals**. These are team awards. The repository maintainer’s primary responsibilities are code and algorithms, construction of the preliminary-round platform, and PAT software development for the regional and national-final stages.
 The official context is available from the [10th competition rules](https://univ.ciciec.com/col.jsp?id=123), the [official ShengDaKe challenge page](https://univ.ciciec.com/nd.jsp?id=1024), and the [official award listing](https://univ.ciciec.com/nd.jsp?fromMid=3&groupId=2&id=1083). The detailed project story is documented in [`docs/competition.md`](docs/competition.md).
 
 ## Open-source scope
